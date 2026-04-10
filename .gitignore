@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.vscode/
+
+# file sinh ra khi chạy
+encoder/output/
+test_stage3/output_images/
+
+# nếu muốn repo gọn thì bỏ model + data
+# data/images/
+# yolov8n.pt
